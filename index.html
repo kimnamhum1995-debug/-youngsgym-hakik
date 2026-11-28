@@ -286,6 +286,19 @@ footer b{color:var(--y)}
 .tgrid.t4 .tcard{flex-basis:calc((100% - 48px)/4)}
 @media(max-width:900px){.tgrid.t4 .tcard{flex-basis:calc((100% - 16px)/2)}}
 @media(max-width:480px){.tgrid.t4 .tcard{flex-basis:100%}}
+
+/* 소개 글 줄바꿈 */
+.nw{display:inline-block}
+.ab-main p,.ab-lead{text-wrap:pretty}
+/* 헬스ALL 카드: 글자 키우고 여백 줄이기 */
+#event .ev-grid .ev-card.ev-all{padding-bottom:14px}
+#event .ev-card.ev-all .ev-body{padding-top:12px}
+#event .ev-card.ev-all .ev-desc{font-size:clamp(32px,3.6vw,40px)!important;line-height:1.15}
+#event .ev-card.ev-all .ev-big{font-size:clamp(60px,7vw,84px);line-height:1.05;margin-top:2px}
+#event .ev-card.ev-all .ev-perks{margin:6px 0 0!important}
+#event .ev-card.ev-all .ev-perks li{font-size:clamp(22px,2.5vw,28px)!important;padding:4px 6px!important;line-height:1.3}
+#event .ev-card.ev-all .ev-pricewrap{margin-top:8px!important;padding-top:10px}
+#event .ev-card.ev-all .ev-price{font-size:clamp(52px,6.6vw,72px)!important}
 </style>
 </head>
 <body id="top">
@@ -343,12 +356,12 @@ footer b{color:var(--y)}
   <div class="ab-head">
     <span class="tag">ABOUT · YOUNGS GYM OKRYEON</span>
     <h2>학익동 헬스장을 찾고 있다면,<br><em>영스짐 학익점</em>에서 시작하세요</h2>
-    <p class="ab-lead">인천 미추홀구 소성로185번길 16-20, 5층. 웨이트부터 유산소·스트레칭까지<br class="abpc"> 목표에 맞춰 편하게 운동할 수 있는 공간입니다.</p>
+    <p class="ab-lead">인천 <span class="nw">미추홀구 소성로185번길 16-20, 5층</span>. 웨이트부터 유산소·스트레칭까지<br class="abpc"> 목표에 맞춰 편하게 운동할 수 있는 공간입니다.</p>
   </div>
   <div class="ab-grid">
     <div class="ab-main">
-      <p><b>영스짐 학익점</b>은 인천광역시 미추홀구 소성로185번길 16-20, 5층에 있는 학익동 헬스장입니다. 웨이트존과 프리웨이트존, 유산소존, 스트레칭존이 나뉘어 있어 그날의 운동 계획에 맞게 이용하실 수 있습니다.</p>
-      <p>운동이 처음이어도 괜찮습니다. 기구 사용법부터 기초 루틴까지 안내해 드리고, 더 체계적인 관리가 필요하다면 <b>학익동 PT(1:1 맞춤 수업)</b> 상담도 받아보실 수 있습니다.</p>
+      <p><b>영스짐 학익점</b>은 인천광역시 <span class="nw">미추홀구 소성로185번길 16-20, 5층</span>에 있는 학익동 헬스장입니다. 웨이트존과 프리웨이트존, 유산소존, 스트레칭존이 나뉘어 있어 그날의 운동 계획에 맞게 이용하실 수 있습니다.</p>
+      <p>운동이 처음이어도 괜찮습니다. 기구 사용법부터 기초 루틴까지 안내해 드리고, 더 체계적인 관리가 필요하다면 <b class="nw">학익동 PT(1:1 맞춤 수업)</b> 상담도 받아보실 수 있습니다.</p>
       <div class="ab-cta"><a class="ab-btn pri" href="#facility">시설 둘러보기 →</a><a class="ab-btn" href="#pt">1:1 PT 알아보기 →</a></div>
     </div>
     <ul class="ab-feats">
@@ -359,7 +372,7 @@ footer b{color:var(--y)}
     </ul>
   </div>
   <div class="ab-bar">
-    <a href="#location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small>위치</small><strong>미추홀구 소성로185번길 16-20, 5층</strong></span></a>
+    <a href="#location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small>위치</small><strong><span class="nw">미추홀구 소성로185번길</span> <span class="nw">16-20, 5층</span></strong></span></a>
     <a href="tel:01077755844"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span><small>전화 문의</small><strong>010-7775-5844</strong></span></a>
     <a href="https://booking.naver.com/booking/6/bizes/1662041" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span><small>방문·체험</small><strong>네이버 예약하기</strong></span></a>
   </div>
@@ -398,7 +411,7 @@ footer b{color:var(--y)}
         </div>
       </div>
 
-      <div class="ev-card">
+      <div class="ev-card ev-all">
         <div class="ev-head"><span>③ EVENT</span></div>
         <div class="ev-body">
           <div class="ev-desc" style="font-size:clamp(24px,2.6vw,30px);font-weight:900;color:#241c19">헬스ALL패키지</div>
@@ -412,7 +425,7 @@ footer b{color:var(--y)}
         </div>
       </div>
 
-      <div class="ev-card hot">
+      <div class="ev-card hot ev-all">
         <div class="ev-head"><span>④ EVENT</span></div>
         <span class="ev-best">BEST</span>
         <div class="ev-body">
