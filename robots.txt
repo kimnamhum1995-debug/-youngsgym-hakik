@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://youngsgym-hakik.vercel.app/sitemap.xml
